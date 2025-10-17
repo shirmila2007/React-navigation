@@ -1,0 +1,10 @@
+.nav ul{
+    display: flex;
+    gap: 50px;
+    font-size: 30px;
+    background-color: rgb(189, 186, 186);
+
+}
+.nav ul li{
+    display: inline;
+}
